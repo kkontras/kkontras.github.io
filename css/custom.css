@@ -1339,3 +1339,18 @@ body.dark #research .research-line .pub-list-item {
     padding: 1rem 0.9rem 0.4rem;
   }
 }
+
+/* Diagrams adapt to the dark theme: invert lightness, keep hues.
+   Illustrations/photos (no .fig-dark) keep their original colors. */
+body.dark #research .pub-figure--dark {
+  background: #1c1c1c;
+}
+
+body.dark #research .pub-figure img.fig-dark {
+  filter: invert(0.89) hue-rotate(180deg) saturate(1.15);
+}
+
+/* Illustrations keep their colors, slightly dimmed for the dark page */
+body.dark #research .pub-figure--photo img {
+  filter: brightness(0.9);
+}
