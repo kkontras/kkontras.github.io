@@ -1,3 +1,4 @@
 User-agent: *
+Allow: /
 
-Sitemap: https://egavves.github.io/sitemap.xml
+Sitemap: https://kkontras.github.io/sitemap.xml

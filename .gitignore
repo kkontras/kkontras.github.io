@@ -1,0 +1,9 @@
+# Jekyll build output (GitHub Pages builds the site itself)
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
