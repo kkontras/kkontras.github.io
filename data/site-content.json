@@ -11,8 +11,18 @@
       "suffix": " at the Foundation Models for the Brain and Body workshop, NeurIPS 2026 in Sydney, with Maitreyee Wairagkar and Hubert Banville."
     },
     {
+      "icon": "fab fa-github",
+      "text": "Oct 2026: Released",
+      "link": {
+        "label": "NeuroAtlas",
+        "url": "https://github.com/kkontras/NeuroAtlas",
+        "em": true
+      },
+      "suffix": ", an open-source benchmark for EEG foundation models: 42 datasets, ~260k hours (pip install neuroatlas-bench)."
+    },
+    {
       "icon": "far fa-file-alt",
-      "text": "Dec 2026: Presented four papers at NeurIPS 2026 in Sydney:",
+      "text": "Sep 2026: Four papers accepted at NeurIPS 2026:",
       "links": [
         {
           "label": "SynIB",
@@ -35,17 +45,7 @@
           "em": true
         }
       ],
-      "suffix": "."
-    },
-    {
-      "icon": "fab fa-github",
-      "text": "Oct 2026: Released",
-      "link": {
-        "label": "NeuroAtlas",
-        "url": "https://github.com/kkontras/NeuroAtlas",
-        "em": true
-      },
-      "suffix": ", an open-source benchmark for EEG foundation models: 42 datasets, ~260k hours (pip install neuroatlas-bench)."
+      "suffix": " (two in the Evaluations & Datasets track)."
     },
     {
       "icon": "far fa-file-alt",
