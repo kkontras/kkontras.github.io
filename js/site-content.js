@@ -3,7 +3,8 @@
     if (!value) {
       return;
     }
-    const needsSpace = container.childNodes.length > 0 && !container.textContent.endsWith(' ');
+    const startsWithPunctuation = /^[.,;:!?)]/.test(value);
+    const needsSpace = container.childNodes.length > 0 && !container.textContent.endsWith(' ') && !startsWithPunctuation;
     container.append(document.createTextNode(`${needsSpace ? ' ' : ''}${value}`));
   };
 

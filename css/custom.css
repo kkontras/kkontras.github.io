@@ -1004,3 +1004,25 @@ body.dark .world-note-publication-name {
     min-height: 96px;
   }
 }
+
+/* --- Dec 2026 refresh --- */
+.li-cite-author .pub-author-me {
+  font-weight: 700;
+}
+
+body.dark .li-cite-author .pub-author-me {
+  color: var(--kk-dark-text);
+}
+
+.pub-footer .pub-tag-code i {
+  margin-right: 0.3rem;
+}
+
+body.dark .pub-footer .pub-tag-code {
+  background: transparent;
+}
+
+.highlight-content .hero-title,
+.highlight-content .hero-lead {
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75), 0 1px 3px rgba(0, 0, 0, 0.6);
+}
