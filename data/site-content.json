@@ -2,7 +2,7 @@
   "news": [
     {
       "icon": "far fa-file-alt",
-      "text": "Feb 2026: Accepted at CVPR for",
+      "text": "Feb 2026: Accepted at CVPR (Highlight) for",
       "link": {
         "label": "Contrastive Fusion for Higher-Order Multimodal Alignment",
         "url": "https://arxiv.org/abs/2511.21331",
@@ -35,6 +35,26 @@
       "text": "Dec 2025: Joined Multisensory Intelligence lab at MIT with Paul Liang."
     },
     {
+      "icon": "far fa-file-alt",
+      "text": "Dec 2025: Accepted at NeurIPS as Spotlight for",
+      "link": {
+        "label": "Balancing Multimodal Training Through Game-Theoretic Regularization",
+        "url": "https://neurips.cc/virtual/2025/loc/san-diego/poster/117227",
+        "em": true
+      },
+      "suffix": "."
+    },
+    {
+      "icon": "fas fa-video",
+      "text": "Sep 2025: Presented a seminar on Multimodal Competition at",
+      "link": {
+        "label": "FORTH",
+        "url": "https://www.youtube.com/watch?v=5H4Hf5yx9Co",
+        "em": true
+      },
+      "suffix": "."
+    },
+    {
       "icon": "fas fa-award",
       "text": "Apr 2025: Received the MISTI:",
       "link": {
@@ -42,17 +62,7 @@
         "url": "https://cis.mit.edu/opportunities/faculty/global-seed-funds/gsf-application",
         "em": true
       },
-      "suffix": " €30k."
-    },
-    {
-      "icon": "far fa-file-alt",
-      "text": "Dec 2025: Accepted at NeurIPS as Spotlight for",
-      "link": {
-        "label": "Multimodal Competition Regularizer",
-        "url": "https://neurips.cc/virtual/2025/loc/san-diego/poster/117227",
-        "em": true
-      },
-      "suffix": "."
+      "suffix": " $30k."
     },
     {
       "icon": "fas fa-file-alt",
@@ -75,20 +85,13 @@
     },
     {
       "icon": "fas fa-video",
-      "text": "Oct 2024: Presented seminars on Multimodal Competition at",
-      "links": [
-        {
-          "label": "KU Leuven",
-          "url": "https://www.youtube.com/watch?v=pFL7BMmyZ1o&t=24s",
-          "em": true
-        },
-        {
-          "label": "FORTH",
-          "url": "https://www.youtube.com/watch?v=5H4Hf5yx9Co",
-          "em": true
-        }
-      ],
-      "suffix": "."
+      "text": "Oct 2024: Presented a seminar on Multimodal Competition at",
+      "suffix": ".",
+      "link": {
+        "label": "KU Leuven",
+        "url": "https://www.youtube.com/watch?v=pFL7BMmyZ1o&t=24s",
+        "em": true
+      }
     },
     {
       "icon": "fas fa-video",
@@ -102,9 +105,9 @@
   ],
   "highlights": [
     {
-      "title": "Multimodal Fusion Balancing Through Game-Theoretic Regularization",
+      "title": "Balancing Multimodal Training Through Game-Theoretic Regularization",
       "authors": "K. Kontras, T. Strypsteen, C. Chatzichristos, P.P. Liang, M. Blaschko, M. De Vos",
-      "venue": "Spotlight at Neurips 2025",
+      "venue": "Spotlight at NeurIPS 2025",
       "image": "./media/MCR_Cover.svg",
       "code_url": "https://github.com/kkontras/MCR",
       "paper_url": "https://arxiv.org/abs/2411.07335"
@@ -119,8 +122,8 @@
     },
     {
       "title": "CoRe-Sleep: A Multimodal Fusion Framework for Time Series Robust to Imperfect Modalities",
-      "authors": "K. Kontras, C. Chatzichristos, J. Suykens, M. De Vos",
-      "venue": "IEEE TSNRE 2024",
+      "authors": "K. Kontras, C. Chatzichristos, H. Phan, J. Suykens, M. De Vos",
+      "venue": "IEEE TNSRE 2024",
       "image": "./media/core-site.drawio.png",
       "code_url": "https://github.com/kkontras/CoRe-Sleep/tree/main",
       "paper_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10400520"
