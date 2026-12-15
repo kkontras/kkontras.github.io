@@ -1054,3 +1054,90 @@ body.dark .pub-footer .pub-tag-code {
   color: var(--kk-dark-accent);
   font-weight: 700;
 }
+
+/* --- Publications: main figure on the left, details on the right --- */
+#publications .pub-list-item {
+  display: grid;
+  grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1.1rem !important;
+}
+
+#publications .pub-figure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+  padding: 0.6rem;
+  border-radius: 10px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+#publications .pub-figure img,
+body.dark #publications .pub-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 230px;
+  object-fit: contain;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+}
+
+#publications .pub-figure--photo {
+  padding: 0;
+  align-self: stretch;
+}
+
+#publications .pub-figure--photo img,
+body.dark #publications .pub-figure--photo img {
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+#publications .pub-content {
+  gap: 0.45rem;
+}
+
+#publications .pub-title a {
+  font-size: 1.12rem;
+  line-height: 1.35;
+}
+
+#publications .pub-summary {
+  margin: 0.15rem 0 0.35rem;
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+
+body.dark #publications .pub-summary {
+  color: var(--kk-dark-text);
+  opacity: 0.88;
+}
+
+@media (max-width: 767.98px) {
+  #publications .pub-list-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.9rem;
+    padding: 0.9rem;
+  }
+
+  #publications .pub-figure--photo img {
+    max-height: 220px;
+  }
+}
+
+#publications .pub-footer .js-cite-modal {
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.28rem 0.7rem;
+  line-height: 1.2;
+}
