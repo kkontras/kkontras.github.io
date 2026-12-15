@@ -1026,3 +1026,15 @@ body.dark .pub-footer .pub-tag-code {
 .highlight-content .hero-lead {
   text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75), 0 1px 3px rgba(0, 0, 0, 0.6);
 }
+
+.pub-figure img.contain-figure {
+  object-fit: contain;
+  object-position: center;
+  background: #ffffff;
+  padding: 2px;
+}
+
+.li-cite-author .pub-author-note {
+  opacity: 0.75;
+  font-style: italic;
+}

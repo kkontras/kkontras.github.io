@@ -3,6 +3,7 @@
   const excludedRepo = 'kkontras/kkontras.github.io';
   const websiteRepo = 'kkontras/kkontras.github.io';
   const featuredRepos = [
+    'kkontras/NeuroAtlas',
     'kkontras/SynIB',
     'kkontras/MCR',
     'kkontras/CoRe-Sleep',
