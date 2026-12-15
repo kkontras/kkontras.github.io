@@ -1339,22 +1339,3 @@ body.dark #research .research-line .pub-list-item {
     padding: 1rem 0.9rem 0.4rem;
   }
 }
-
-/* Diagrams sit on a soft panel: the figure's white blends into the panel
-   tone (multiply), dark lines and text stay dark. Change the tone here. */
-:root {
-  --kk-fig-panel: #d8cfbf;
-}
-
-body.dark #research .pub-figure--dark {
-  background: var(--kk-fig-panel);
-}
-
-body.dark #research .pub-figure img.fig-dark {
-  mix-blend-mode: multiply;
-}
-
-/* Illustrations keep their colors, slightly dimmed for the dark page */
-body.dark #research .pub-figure--photo img {
-  filter: brightness(0.9);
-}
