@@ -19,8 +19,8 @@
   --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
-  --text: 46rem;
-  --wide: 70rem;
+  --text: 52rem;
+  --wide: 76rem;
 }
 
 [data-theme="dark"] {
@@ -51,7 +51,7 @@ html {
 body {
   margin: 0;
   font-family: var(--serif);
-  font-size: 1.1875rem;
+  font-size: 1.25rem;
   line-height: 1.6;
   font-optical-sizing: auto;
   text-rendering: optimizeLegibility;
@@ -259,7 +259,7 @@ a:hover {
   line-height: 1.4;
   color: var(--ink-soft);
   margin: 0 0 2rem;
-  max-width: 40rem;
+  max-width: 46rem;
 }
 
 .byline {
@@ -564,7 +564,7 @@ figcaption b {
   margin-right: 0.25rem;
 }
 
-@media (min-width: 1280px) {
+@media (min-width: 1600px) {
   .sidenote {
     float: right;
     clear: right;
