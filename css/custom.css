@@ -1038,3 +1038,19 @@ body.dark .pub-footer .pub-tag-code {
   opacity: 0.75;
   font-style: italic;
 }
+
+/* News: dash marker at the start of each item, wrapped lines hang under the text */
+.news-text {
+  display: block;
+  position: relative;
+  padding-left: 1.05rem;
+}
+
+.news-text::before {
+  content: '\2013';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--kk-dark-accent);
+  font-weight: 700;
+}
