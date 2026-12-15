@@ -102,7 +102,7 @@
                             <a class="nav-link " href="./#about" data-target="#about"><span>Home</span></a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link " href="./#highlights" data-target="#highlights"><span>Highlights</span></a>
+                            <a class="nav-link " href="./#research" data-target="#research"><span>Research</span></a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link " href="./#publications"
@@ -273,36 +273,85 @@
     </section>
 
 
-    <section id="highlights" class="home-section wg-slider   carousel slide" data-ride="carousel" data-interval="7000">
-        <div class="home-section-bg ">
-        </div>
-
-        <ol class="carousel-indicators" id="highlights-indicators"></ol>
-
-        <div class="carousel-inner" id="highlights-items"></div>
-        <noscript>
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <div class="position-absolute d-flex w-100 h-100 justify-content-center align-items-center">
-                        <div class="wg-hero dark container highlight-hero">
-                            <h1 class="hero-title">Highlights</h1>
-                            <p class="hero-lead">Enable JavaScript to load featured projects.</p>
-                        </div>
+    <section id="research" class="home-section wg-research">
+        <div class="container">
+            <div class="row mb-2">
+                <div class="col-12">
+                    <h1 class="mb-0">Research</h1>
+                    <p class="world-notes-home-subtitle">Lines of work, and how each paper leads to the next.</p>
+                </div>
+            </div>
+            <div class="research-lines">
+                <div class="research-line">
+                    <h3 class="research-line-title">From modality competition to synergy</h3>
+                    <p class="research-line-desc">Why multimodal models under-use some of their inputs, and how to train them so that modalities cooperate and capture what only their combination reveals.</p>
+                    <div class="research-chain">
+                        <a class="research-node" href="#pub-mlb">
+                            <span class="research-node-fig"><img src="./media/web/fig_mlb.jpg" loading="lazy" decoding="async" alt="Multi-loss gradient modulation"></span>
+                            <span class="research-node-name">MLB</span>
+                            <span class="research-node-venue">BMVC 2024 · IJCV 2026</span>
+                        </a>
+                        <span class="research-arrow" aria-hidden="true"></span>
+                        <a class="research-node" href="#pub-mcr">
+                            <span class="research-node-fig"><img src="./media/web/fig_mcr.jpg" loading="lazy" decoding="async" alt="Multimodal Competition Regularizer"></span>
+                            <span class="research-node-name">MCR</span>
+                            <span class="research-node-venue">NeurIPS 2025 Spotlight</span>
+                        </a>
+                        <span class="research-arrow" aria-hidden="true"></span>
+                        <a class="research-node" href="#pub-confu">
+                            <span class="research-node-fig"><img src="./media/web/fig_confu.jpg" loading="lazy" decoding="async" alt="Contrastive Fusion"></span>
+                            <span class="research-node-name">ConFu</span>
+                            <span class="research-node-venue">CVPR 2026 Highlight</span>
+                        </a>
+                        <span class="research-arrow" aria-hidden="true"></span>
+                        <a class="research-node" href="#pub-synib">
+                            <span class="research-node-fig"><img src="./media/web/fig_synib.jpg" loading="lazy" decoding="async" alt="SynIB"></span>
+                            <span class="research-node-name">SynIB</span>
+                            <span class="research-node-venue">NeurIPS 2026</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="research-line">
+                    <h3 class="research-line-title">From robust sleep staging to EEG foundation models</h3>
+                    <p class="research-line-desc">From a multimodal sleep model that survives missing signals, to benchmarking EEG foundation models in the clinic, to building one on the raw signal.</p>
+                    <div class="research-chain">
+                        <a class="research-node" href="#pub-coresleep">
+                            <span class="research-node-fig"><img src="./media/web/fig_coresleep.jpg" loading="lazy" decoding="async" alt="CoRe-Sleep"></span>
+                            <span class="research-node-name">CoRe-Sleep</span>
+                            <span class="research-node-venue">IEEE TNSRE 2024</span>
+                        </a>
+                        <span class="research-arrow" aria-hidden="true"></span>
+                        <a class="research-node" href="#pub-neuroatlas">
+                            <span class="research-node-fig"><img src="./media/web/fig_neuroatlas.jpg" loading="lazy" decoding="async" alt="NeuroAtlas"></span>
+                            <span class="research-node-name">NeuroAtlas</span>
+                            <span class="research-node-venue">NeurIPS 2026</span>
+                        </a>
+                        <span class="research-arrow" aria-hidden="true"></span>
+                        <a class="research-node" href="#pub-bfm2">
+                            <span class="research-node-fig"><img src="./media/web/fig_bfm2.jpg" loading="lazy" decoding="async" alt="B[FM] squared"></span>
+                            <span class="research-node-name">B[FM]&sup2;</span>
+                            <span class="research-node-venue">NeurIPS 2026</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="research-line">
+                    <h3 class="research-line-title">Time series and information beyond the brain</h3>
+                    <p class="research-line-desc">Weak-signal recovery in precision physics data, and estimating how information flows between time series over lags and time.</p>
+                    <div class="research-chain research-chain--set">
+                        <a class="research-node" href="#pub-phyts">
+                            <span class="research-node-fig"><img src="./media/web/fig_phyts.jpg" loading="lazy" decoding="async" alt="PhyTS"></span>
+                            <span class="research-node-name">PhyTS</span>
+                            <span class="research-node-venue">NeurIPS 2026</span>
+                        </a>
+                        <a class="research-node" href="#pub-atempo">
+                            <span class="research-node-fig"><img src="./media/web/fig_atempo.jpg" loading="lazy" decoding="async" alt="ATEMPO"></span>
+                            <span class="research-node-name">ATEMPO</span>
+                            <span class="research-node-venue">Preprint 2026</span>
+                        </a>
                     </div>
                 </div>
             </div>
-        </noscript>
-
-
-        <a class="carousel-control-prev" href="#highlights" data-slide="prev">
-            <span class="carousel-control-prev-icon"></span>
-            <span class="sr-only">Previous</span>
-        </a>
-        <a class="carousel-control-next" href="#highlights" data-slide="next">
-            <span class="carousel-control-next-icon"></span>
-            <span class="sr-only">Next</span>
-        </a>
-
+        </div>
     </section>
 
 
@@ -322,7 +371,7 @@
                 <!-- Offset on large screens for a subtle indent -->
                 <div class="col-12 col-lg-10 offset-lg-1">
 
-                    <div class="pub-list-item view-citation mb-3">
+                    <div id="pub-atempo" class="pub-list-item view-citation mb-3">
                         <div class="pub-figure">
                             <img src="./media/web/fig_atempo.jpg" loading="lazy" decoding="async" alt="ATEMPO: one shared diffusion model queried for transfer entropy at every lag and time">
                         </div>
@@ -354,7 +403,7 @@
                         </div>
                     </div>
 
-                    <div class="pub-list-item view-citation mb-3">
+                    <div id="pub-synib" class="pub-list-item view-citation mb-3">
                         <div class="pub-figure">
                             <img src="./media/web/fig_synib.jpg" loading="lazy" decoding="async" alt="SynIB method: masking one modality and penalizing confident predictions">
                         </div>
@@ -389,7 +438,7 @@
                         </div>
                     </div>
 
-                    <div class="pub-list-item view-citation mb-3">
+                    <div id="pub-neuroatlas" class="pub-list-item view-citation mb-3">
                         <div class="pub-figure">
                             <img src="./media/web/fig_neuroatlas.jpg" loading="lazy" decoding="async" alt="NeuroAtlas overview: epilepsy, sleep, brain age and BCI tasks across EEG, time-series and supervised models">
                         </div>
@@ -433,7 +482,7 @@
                         </div>
                     </div>
 
-                    <div class="pub-list-item view-citation mb-3">
+                    <div id="pub-bfm2" class="pub-list-item view-citation mb-3">
                         <div class="pub-figure">
                             <img src="./media/web/fig_bfm2.jpg" loading="lazy" decoding="async" alt="B[FM]&sup2; overview: flow matching on raw EEG with a SplitUNet">
                         </div>
@@ -469,7 +518,7 @@
                         </div>
                     </div>
 
-                    <div class="pub-list-item view-citation mb-3">
+                    <div id="pub-phyts" class="pub-list-item view-citation mb-3">
                         <div class="pub-figure">
                             <img src="./media/web/fig_phyts.jpg" loading="lazy" decoding="async" alt="PhyTS overview: LIGO, TESS, ABRACADABRA and Project 8 tasks">
                         </div>
@@ -503,7 +552,7 @@
                         </div>
                     </div>
 
-                    <div class="pub-list-item view-citation mb-3">
+                    <div id="pub-mcr" class="pub-list-item view-citation mb-3">
                         <div class="pub-figure">
                             <img src="./media/web/fig_mcr.jpg" loading="lazy" decoding="async" alt="Multimodal Competition Regularizer concept and game strategies">
                         </div>
@@ -537,7 +586,7 @@
                         </div>
                     </div>
 
-                    <div class="pub-list-item view-citation mb-3">
+                    <div id="pub-confu" class="pub-list-item view-citation mb-3">
                         <div class="pub-figure">
                             <img src="./media/web/fig_confu.jpg" loading="lazy" decoding="async" alt="Contrastive Fusion retrieves from single and fused modalities where other methods fail">
                         </div>
@@ -569,7 +618,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="pub-list-item view-citation mb-3">
+                    <div id="pub-thesis" class="pub-list-item view-citation mb-3">
                         <div class="pub-figure pub-figure--photo">
                             <img src="./media/web/fig_thesis.jpg" loading="lazy" decoding="async" alt="Multimodal Fusion thesis cover">
                         </div>
@@ -599,7 +648,7 @@
 
 
 
-                    <div class="pub-list-item view-citation mb-3">
+                    <div id="pub-mlb" class="pub-list-item view-citation mb-3">
                         <div class="pub-figure">
                             <img src="./media/web/fig_mlb.jpg" loading="lazy" decoding="async" alt="Multi-loss gradient modulation compared with prior balancing methods">
                         </div>
@@ -632,7 +681,7 @@
                         </div>
                     </div>
 
-                    <div class="pub-list-item view-citation mb-3">
+                    <div id="pub-coresleep" class="pub-list-item view-citation mb-3">
                         <div class="pub-figure">
                             <img src="./media/web/fig_coresleep.jpg" loading="lazy" decoding="async" alt="CoRe-Sleep: multimodal EEG and EOG sleep staging">
                         </div>

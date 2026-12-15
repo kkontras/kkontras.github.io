@@ -159,31 +159,5 @@
       },
       "suffix": "on future health systems."
     }
-  ],
-  "highlights": [
-    {
-      "title": "Balancing Multimodal Training Through Game-Theoretic Regularization",
-      "authors": "K. Kontras, T. Strypsteen, C. Chatzichristos, P.P. Liang, M. Blaschko, M. De Vos",
-      "venue": "Spotlight at NeurIPS 2025",
-      "image": "./media/web/mcr_cover.jpg",
-      "code_url": "https://github.com/kkontras/MCR",
-      "paper_url": "https://arxiv.org/abs/2411.07335"
-    },
-    {
-      "title": "Improving Multimodal Learning with Multi-Loss Gradient Modulation",
-      "authors": "K. Kontras, C. Chatzichristos, M. Blaschko, M. De Vos",
-      "venue": "BMVC 2024 & IJCV 2026",
-      "image": "./media/MLB_site.svg",
-      "code_url": "https://github.com/kkontras/MLB",
-      "paper_url": "https://arxiv.org/pdf/2405.07930"
-    },
-    {
-      "title": "CoRe-Sleep: A Multimodal Fusion Framework for Time Series Robust to Imperfect Modalities",
-      "authors": "K. Kontras, C. Chatzichristos, H. Phan, J. Suykens, M. De Vos",
-      "venue": "IEEE TNSRE 2024",
-      "image": "./media/web/coresleep_site.jpg",
-      "code_url": "https://github.com/kkontras/CoRe-Sleep/tree/main",
-      "paper_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10400520"
-    }
   ]
 }
