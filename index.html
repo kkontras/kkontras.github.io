@@ -15,7 +15,7 @@
     <meta name="author" content="Konstantinos Kontras"/>
     <meta name="description" content="Personal website of Konstantinos Kontras."/>
     <link rel="alternate" hreflang="en-us" href="https://kkontras.github.io/"/>
-    <meta name="theme-color" content="#1565c0"/>
+    <meta name="theme-color" content="#242424"/>
     <link rel="stylesheet" href="./css/vendor-bundle.min.css" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css"
           integrity="sha512-W0xM4mr6dEP9nREo7Z9z+9X70wytKvMGeDsj7ps2+xg5QPrEBXC8tAW1IFnzjR6eoJ90JmCnFzerQJTLzIEHjA=="
@@ -83,6 +83,7 @@
 </head>
 <body id="top" data-spy="scroll" data-offset="70" data-target="#navbar-main" class="page-wrapper dark">
 <script src="./js/wowchemy-init.min.js"></script>
+<script src="./js/force-dark.js"></script>
 <aside class="search-modal" id="search">
     <div class="container">
         <section class="search-header">
@@ -159,17 +160,6 @@
                         </li>
                     </ul>
                 </div>
-                <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
-<!--                    <li class="nav-item">-->
-<!--                        <a class="nav-link js-search" href="#" aria-label="Search"><i class="fas fa-search"-->
-<!--                                                                                      aria-hidden="true"></i></a>-->
-<!--                    </li>-->
-                    <li class="nav-item">
-                        <button id="main-theme-toggle" class="nav-link theme-icon-btn" type="button" aria-label="Toggle dark and light mode" title="Switch to light mode">
-                            <i id="main-theme-toggle-icon" class="fas fa-sun" aria-hidden="true"></i>
-                        </button>
-                    </li>
-                </ul>
             </div>
         </nav>
     </header>
@@ -801,32 +791,6 @@
         </div>
     </div>
 </div>
-<script>
-(() => {
-  const storageKey = 'main-site-theme';
-  const toggleButton = document.getElementById('main-theme-toggle');
-  const icon = document.getElementById('main-theme-toggle-icon');
-  if (!toggleButton || !icon) return;
-
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  const savedTheme = localStorage.getItem(storageKey);
-  const initialTheme = savedTheme || (document.body.classList.contains('dark') ? 'dark' : (prefersDark ? 'dark' : 'light'));
-
-  function setTheme(theme) {
-    document.body.classList.remove('dark', 'light');
-    document.body.classList.add(theme);
-    icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
-    toggleButton.title = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
-    localStorage.setItem(storageKey, theme);
-  }
-
-  setTheme(initialTheme);
-  toggleButton.addEventListener('click', () => {
-    const next = document.body.classList.contains('dark') ? 'light' : 'dark';
-    setTheme(next);
-  });
-})();
-</script>
 <script src="./js/wowchemy-publication.js" type="module"></script>
 <script src="./js/site-content.js"></script>
 <script src="./js/world-notes.js"></script>

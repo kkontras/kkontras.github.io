@@ -180,6 +180,7 @@
   </style>
 </head>
 <body id="top" class="page-wrapper dark">
+<script src="../../js/force-dark.js"></script>
   <div class="page-header">
     <header class="header--fixed">
       <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
@@ -217,13 +218,6 @@
               </li>
             </ul>
           </div>
-          <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
-            <li class="nav-item">
-              <button id="main-theme-toggle" class="nav-link theme-icon-btn" type="button" aria-label="Toggle dark and light mode" title="Switch to light mode">
-                <i id="main-theme-toggle-icon" class="fas fa-sun" aria-hidden="true"></i>
-              </button>
-            </li>
-          </ul>
         </div>
       </nav>
     </header>
@@ -237,31 +231,6 @@
 
   <script src="../../js/vendor-bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-  <script>
-    (function () {
-      const storageKey = 'main-site-theme';
-      const toggleButton = document.getElementById('main-theme-toggle');
-      const icon = document.getElementById('main-theme-toggle-icon');
-      if (!toggleButton || !icon) return;
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      const savedTheme = localStorage.getItem(storageKey);
-      const initialTheme = savedTheme || (document.body.classList.contains('dark') ? 'dark' : (prefersDark ? 'dark' : 'light'));
-
-      function setTheme(theme) {
-        document.body.classList.remove('dark', 'light');
-        document.body.classList.add(theme);
-        icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
-        toggleButton.title = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
-        localStorage.setItem(storageKey, theme);
-      }
-
-      setTheme(initialTheme);
-      toggleButton.addEventListener('click', function () {
-        const next = document.body.classList.contains('dark') ? 'light' : 'dark';
-        setTheme(next);
-      });
-    })();
-  </script>
 
   <script>
     function formatReferences(root) {
