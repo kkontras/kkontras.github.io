@@ -1339,3 +1339,69 @@ body.dark #research .research-line .pub-list-item {
     padding: 1rem 0.9rem 0.4rem;
   }
 }
+
+/* --- Paper links: quiet text instead of coloured pills ---
+   Venue first, in the body text colour; then Project / Code / Docs / PyPI / Cite
+   in muted grey, which brighten and underline on hover. */
+body.dark .pub-footer {
+  gap: 0.3rem 1.15rem;
+  margin-top: 0.15rem;
+}
+
+body.dark .pub-footer .pub-tag,
+body.dark .pub-footer .pub-tag:visited,
+body.dark .pub-footer em,
+body.dark #research .pub-footer .js-cite-modal {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  font-size: 0.86rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.5;
+  color: #a39d93;
+}
+
+body.dark .pub-footer .pub-tag:not(.pub-tag-code),
+body.dark .pub-footer em {
+  color: var(--kk-dark-text);
+  font-weight: 600;
+}
+
+body.dark .pub-footer .pub-tag i,
+body.dark #research .pub-footer .js-cite-modal i {
+  margin-right: 0.35rem;
+  font-size: 0.85em;
+  opacity: 0.85;
+}
+
+body.dark .pub-footer .pub-tag:hover,
+body.dark .pub-footer .pub-tag:focus-visible,
+body.dark #research .pub-footer .js-cite-modal:hover,
+body.dark #research .pub-footer .js-cite-modal:focus-visible {
+  background: none;
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+body.dark #research .pub-footer .js-cite-modal:focus {
+  box-shadow: none;
+}
+
+/* beat the older "all links in a paper card are light blue" rule above */
+body.dark .pub-list-item .pub-footer a.pub-tag {
+  color: #a39d93 !important;
+}
+
+body.dark .pub-list-item .pub-footer a.pub-tag:not(.pub-tag-code) {
+  color: var(--kk-dark-text) !important;
+}
+
+body.dark .pub-list-item .pub-footer a.pub-tag:hover,
+body.dark .pub-list-item .pub-footer a.pub-tag:focus-visible {
+  color: #ffffff !important;
+}
