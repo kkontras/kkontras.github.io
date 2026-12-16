@@ -1437,3 +1437,17 @@ body.dark .pub-footer {
 body.dark .pub-list-item .pub-footer a.pub-tag:not(.pub-tag-code) {
   margin-right: 0.6rem;
 }
+
+/* Venue: the one coloured element in the card's footer, in the site's warm accent
+   (same as the news dashes), so it is the first thing the eye lands on. */
+body.dark .pub-list-item .pub-footer a.pub-tag:not(.pub-tag-code) {
+  color: var(--kk-dark-accent) !important;
+  font-weight: 600;
+}
+
+body.dark .pub-list-item .pub-footer a.pub-tag:not(.pub-tag-code):hover,
+body.dark .pub-list-item .pub-footer a.pub-tag:not(.pub-tag-code):focus-visible {
+  color: var(--kk-dark-accent) !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
