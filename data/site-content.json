@@ -11,6 +11,16 @@
       "suffix": " at the Foundation Models for the Brain and Body workshop, NeurIPS 2026 in Sydney, with Maitreyee Wairagkar and Hubert Banville."
     },
     {
+      "icon": "fas fa-trophy",
+      "text": "Dec 2026: Ranked 6th in Track 3 (Sleep Onset) of the",
+      "link": {
+        "label": "EEG/EMG Foundation Challenge 2026",
+        "url": "https://neural-interfaces26.github.io/",
+        "em": true
+      },
+      "suffix": " at the Foundation Models for the Brain and Body workshop, NeurIPS 2026."
+    },
+    {
       "icon": "far fa-file-alt",
       "text": "Oct 2026: New preprint on transfer entropy estimation:",
       "link": {
