@@ -1405,3 +1405,35 @@ body.dark .pub-list-item .pub-footer a.pub-tag:hover,
 body.dark .pub-list-item .pub-footer a.pub-tag:focus-visible {
   color: #ffffff !important;
 }
+
+/* Action links (Project / Code / Docs / PyPI / Cite): neutral outlined buttons,
+   no colour, so they read as clickable; the venue stays plain text. */
+body.dark .pub-list-item .pub-footer a.pub-tag-code,
+body.dark #research .pub-footer .js-cite-modal {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.7rem !important;
+  border: 1px solid rgba(236, 230, 219, 0.28) !important;
+  border-radius: 6px !important;
+  color: #e6e0d6 !important;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: background-color 120ms linear, border-color 120ms linear;
+}
+
+body.dark .pub-list-item .pub-footer a.pub-tag-code:hover,
+body.dark .pub-list-item .pub-footer a.pub-tag-code:focus-visible,
+body.dark #research .pub-footer .js-cite-modal:hover,
+body.dark #research .pub-footer .js-cite-modal:focus-visible {
+  background: rgba(236, 230, 219, 0.1) !important;
+  border-color: rgba(236, 230, 219, 0.55) !important;
+  color: #ffffff !important;
+}
+
+body.dark .pub-footer {
+  gap: 0.45rem 0.5rem;
+}
+
+body.dark .pub-list-item .pub-footer a.pub-tag:not(.pub-tag-code) {
+  margin-right: 0.6rem;
+}
