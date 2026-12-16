@@ -41,7 +41,11 @@
   box-sizing: border-box;
 }
 
+/* Everything is sized in rem, so the whole page scales with this one value:
+   15px on laptops and tablets, 16px at 1440px, up to 17.6px on large monitors.
+   Line length stays at ~90 characters while the column grows with the screen. */
 html {
+  font-size: clamp(93.75%, 71.875% + 0.3125vw, 110%);
   background: var(--paper);
   color: var(--ink);
   -webkit-text-size-adjust: 100%;
@@ -224,6 +228,61 @@ a:hover {
 
   .layout {
     grid-template-columns: minmax(15.5rem, 1fr) minmax(0, var(--wide)) minmax(1.25rem, 1fr);
+  }
+}
+
+/* Contents for screens without room for the sidebar */
+.toc-inline {
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  line-height: 1.35;
+  margin: 0 0 2.5rem;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.toc-inline summary {
+  cursor: pointer;
+  padding: 0.75rem 0;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.toc-inline summary:hover {
+  color: var(--ink);
+}
+
+.toc-inline ol {
+  margin: 0 0 1rem;
+  padding: 0 0 0 1.4rem;
+  columns: 2 16rem;
+  column-gap: 2rem;
+}
+
+.toc-inline li {
+  padding: 0.22rem 0;
+  break-inside: avoid;
+}
+
+.toc-inline a {
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.toc-inline a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+@media (min-width: 1360px) {
+  .toc-inline {
+    display: none;
+  }
+}
+
+@media print {
+  .toc-inline {
+    display: none;
   }
 }
 
@@ -816,7 +875,7 @@ figcaption b {
 
 @media (max-width: 640px) {
   body {
-    font-size: 1.0625rem;
+    font-size: 1.125rem;
   }
 
   .post-header {
