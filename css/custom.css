@@ -1451,3 +1451,12 @@ body.dark .pub-list-item .pub-footer a.pub-tag:not(.pub-tag-code):focus-visible 
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Slightly narrower page sections on large screens (template default: 1290px) */
+@media (min-width: 1200px) {
+  .home-section > .container,
+  .container,
+  #navbar-main > .container-xl {
+    max-width: 1140px;
+  }
+}
