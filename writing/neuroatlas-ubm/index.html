@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lato:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
-  <link rel="stylesheet" href="../../css/article.css?v=20261218b">
+  <link rel="stylesheet" href="../../css/article.css?v=20261218c">
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
@@ -38,44 +38,46 @@
     <nav class="toc" aria-label="Contents">
       <p>Contents</p>
       <ol>
-      <li><a href="#how-we-tested-ubm">How we tested UBM</a></li>
-      <li><a href="#section-1">1. Among the best foundation models</a></li>
-      <li><a href="#section-2">2. The probe decides</a></li>
-      <li><a href="#section-3">3. What pretraining adds</a></li>
-      <li><a href="#where-this-leaves-the-field">Where this leaves the field</a></li>
-      <li><a href="#references">References</a></li>
-      <li><a href="#appendix-a">A. Setup</a></li>
-      <li><a href="#appendix-b">B. Every comparison</a></li>
-      <li><a href="#appendix-c">C. Sequence model</a></li>
-      <li><a href="#appendix-d">D. Clinical sleep metrics</a></li>
-      <li><a href="#appendix-e">E. Every dataset</a></li>
+        <li><a href="#how-we-tested-ubm">How we tested UBM</a></li>
+        <li><a href="#section-1">1. UBM is among the best EEG foundation models we have tested</a></li>
+        <li><a href="#section-2">2. Against supervised models, the type of probe decides</a></li>
+        <li><a href="#section-3">3. What pretraining adds depends on the task</a></li>
+        <li><a href="#where-this-leaves-the-field">Where this leaves the field</a></li>
+        <li><a href="#references">References</a></li>
+        <li><a href="#appendix">Appendix</a>
+          <ol>
+            <li><a href="#appendix-a">A. Setup</a></li>
+            <li><a href="#appendix-b">B. Every comparison at a glance</a></li>
+            <li><a href="#appendix-c">C. Sleep staging with a sequence model</a></li>
+            <li><a href="#appendix-d">D. Clinical sleep metrics</a></li>
+            <li><a href="#appendix-e">E. Results for every dataset–task pair</a></li>
+          </ol>
+        </li>
       </ol>
     </nav>
     <main class="article">
   <header class="post-header">
-    <h1>How universal is the Universal Brain Model?</h1>
-    <p class="dek">Meta’s UBM on 42 EEG datasets, against more than 30 other models and its own untrained twin</p>
-    <div class="byline">
-      <span><strong>Konstantinos Kontras and the NeuroAtlas team</strong></span>
-      <span>December 2026</span>
-      <span>12 min read</span>
-      <button type="button" class="theme-switch" aria-pressed="false">Dark page</button>
-    </div>
+    <h1>How universal is<br>the Universal Brain Model?</h1>
+    <p class="byline">Konstantinos Kontras and the NeuroAtlas team<span class="byline-date">December 2026</span></p>
   </header>
   <details class="toc-inline">
     <summary>Contents</summary>
     <ol>
       <li><a href="#how-we-tested-ubm">How we tested UBM</a></li>
-      <li><a href="#section-1">1. Among the best foundation models</a></li>
-      <li><a href="#section-2">2. The probe decides</a></li>
-      <li><a href="#section-3">3. What pretraining adds</a></li>
+      <li><a href="#section-1">1. UBM is among the best EEG foundation models we have tested</a></li>
+      <li><a href="#section-2">2. Against supervised models, the type of probe decides</a></li>
+      <li><a href="#section-3">3. What pretraining adds depends on the task</a></li>
       <li><a href="#where-this-leaves-the-field">Where this leaves the field</a></li>
       <li><a href="#references">References</a></li>
-      <li><a href="#appendix-a">A. Setup</a></li>
-      <li><a href="#appendix-b">B. Every comparison</a></li>
-      <li><a href="#appendix-c">C. Sequence model</a></li>
-      <li><a href="#appendix-d">D. Clinical sleep metrics</a></li>
-      <li><a href="#appendix-e">E. Every dataset</a></li>
+      <li><a href="#appendix">Appendix</a>
+        <ol>
+          <li><a href="#appendix-a">A. Setup</a></li>
+          <li><a href="#appendix-b">B. Every comparison at a glance</a></li>
+          <li><a href="#appendix-c">C. Sleep staging with a sequence model</a></li>
+          <li><a href="#appendix-d">D. Clinical sleep metrics</a></li>
+          <li><a href="#appendix-e">E. Results for every dataset–task pair</a></li>
+        </ol>
+      </li>
     </ol>
   </details>
 
@@ -121,7 +123,7 @@
 
   <p>To score a 30-second epoch, sleep experts look at the minutes around it, and so do the supervised sleep stagers. A linear probe sees only the epoch itself, and with it the supervised models lead on most cohorts. With a small sequence model over the surrounding ten minutes on top of every frozen model, UBM reaches or passes the best supervised model on six of the nine cohorts where we could run it (<a href="#fig-lstm">Figure&nbsp;2</a>). Each task family therefore needs an agreed probe.</p>
 
-  <figure class="wide" id="fig-lstm">
+  <figure id="fig-lstm">
     <div class="plate"><a href="fig_lstm.svg" title="Open the figure at full size"><img src="fig_lstm.svg" width="893" height="396" loading="lazy" alt="Figure 2: A sequence model closes most of the sleep-staging gap to supervised models."></a></div>
     <figcaption><b>Figure 2. A sequence model closes most of the sleep-staging gap to supervised models.</b> Difference in test Cohen’s <i>κ</i>, mean over five subject-level folds, on nine sleep cohorts. Open circles: linear probe on single 30-second epochs, as everywhere else in this post. Filled circles: the same bidirectional LSTM over 21 consecutive epochs on top of every frozen model. Left: UBM base minus the best of SleePyCo, SleepTransformer and CoRe-Sleep (30-second or 5-minute input); right of the dashed line UBM is ahead. Right: UBM base minus the same network with random weights. Cohorts are sorted by the left panel’s sequence-model gap; the absolute <i>κ</i> of every model is in <a href="#tab-lstm">Table&nbsp;1</a> in the appendix.</figcaption>
   </figure>
@@ -137,7 +139,7 @@
 
   <h2 id="section-3">3. What pretraining adds depends on the task</h2>
 
-  <figure class="wide" id="fig-pretrain">
+  <figure id="fig-pretrain">
     <div class="plate"><a href="fig_pretrain.svg" title="Open the figure at full size"><img src="fig_pretrain.svg" width="1037" height="778" loading="lazy" alt="Figure 4: What pretraining adds to the architecture."></a></div>
     <figcaption><b>Figure 4. What pretraining adds to the architecture.</b> Open circles show UBM base with random weights and filled dots pretrained UBM base; the line between them is the gain from pretraining, blue when it exceeds one fold SD and grey otherwise. Datasets are sorted by gain within each panel. The brain-age axis is reversed, so further right is better in every panel.</figcaption>
   </figure>
@@ -148,7 +150,7 @@
 
   <p>Each of the four released checkpoints, from 1.6 to 85 million parameters, ranks higher than the one below (<a href="#fig-scale">Figure&nbsp;5</a>), but on brain age the two smallest rank no higher than untrained UBM base, while trained base ranks in the top 15%. This matters for wearables and other edge devices, which cannot run an 85-million-parameter encoder. As David J. Heeger (NYU) pointed out to us, benchmarks rarely ask how much of a foundation model’s benefit survives at the sizes these devices allow. For UBM, on tasks that depend on pretraining, the answer so far is little.</p>
 
-  <figure class="wide" id="fig-scale">
+  <figure id="fig-scale">
     <div class="plate"><a href="fig_scale.svg" title="Open the figure at full size"><img src="fig_scale.svg" width="1008" height="360" loading="lazy" alt="Figure 5: Rank improves with the number of parameters."></a></div>
     <figcaption><b>Figure 5. Rank improves with the number of parameters.</b> Mean percentile rank among all models (100% = best on every dataset) for each pretrained UBM checkpoint, one panel per task group. The dashed line is UBM base with random weights, and the shaded area is the gain from pretraining at each size.</figcaption>
   </figure>
@@ -205,7 +207,7 @@
     <li id="ref-8">Rahul Thapa, Christopher Sun, William&nbsp;Theodor Lehn-Schioler, Sophia&nbsp;Claire Kivelson, Umaer Hanif, Hyatt Moore, Harrison&nbsp;G. Zhang, Hafsa Ahmed, Marcus Dige, Niels&nbsp;R. Lorenzen, Elisabeth Roxane&nbsp;M. Heremans, Adrien Specht, Ulysse Gimenez, Robin Guillard, Andreas Brink-Kjaer, James Zou, and Emmanuel Mignot. Learning transferable human physiology from two million hours of sleep with SleepFM-2, 2026. <a href="https://arxiv.org/abs/2609.06849">arxiv.org/abs/2609.06849</a></li>
   </ol>
 
-  <p class="appendix-mark">Appendix</p>
+  <p class="appendix-mark" id="appendix">Appendix</p>
 
   <h2 id="appendix-a">A. Setup</h2>
 
@@ -219,7 +221,7 @@
 
   <p><a href="#fig-h2h">Figure&nbsp;1</a> in the main text only counts, for each task group, the datasets on which UBM base is ahead, tied or behind. <a href="#fig-heatmap">Figure&nbsp;6</a> shows the gaps behind those counts, one row per dataset–task pair, so it is visible which datasets drive each result and by how much. Each cell is the gap between UBM base and its random-weight copy or the best model of a family, in fold-to-fold standard deviations, and a gap within one SD counts as a tie, as in the main text.</p>
 
-  <figure class="wide" id="fig-heatmap">
+  <figure id="fig-heatmap">
     <div class="plate"><a href="fig_heatmap_appendix.svg" title="Open the figure at full size"><img src="fig_heatmap_appendix.svg" width="1094" height="950" loading="lazy" alt="Figure 6: UBM base against its random-weight copy and the best model of each family."></a></div>
     <figcaption><b>Figure 6. UBM base against its random-weight copy and the best model of each family.</b> Gaps in fold-to-fold SDs, positive when UBM base is ahead, one row per dataset–task pair. For sleep staging, the last column compares UBM base and the best supervised model with the same sequence model on top of both; it is blank on the cohorts where we could not run it.</figcaption>
   </figure>
@@ -228,7 +230,7 @@
 
   <p><a href="#tab-lstm">Table&nbsp;1</a> gives the values behind <a href="#fig-lstm">Figure&nbsp;2</a>. The sequence model is a bidirectional LSTM over 21 consecutive 30-second epochs, trained on the frozen embeddings of each model with the same settings for all of them. It lifts every model, including the random-weight copy, and UBM base gains more than the supervised stagers on most cohorts, since they already look at the surrounding epochs. With it, UBM base is ahead of or level with the best other foundation model on all nine cohorts.</p>
 
-  <figure class="wide table-figure" id="tab-lstm">
+  <figure class="table-figure" id="tab-lstm">
     <div class="table-wrap">
 <table class="results results-small">
 <thead>
@@ -264,7 +266,7 @@
 
   <p><a href="#tab-all">Table&nbsp;2</a> lists every pair, with the mean over five folds and the fold-to-fold SD in small print. It shows UBM base with its rank among all models evaluated on that task, the best model of each other family, named in small print, and UBM’s random-weight copy with how far pretrained UBM base is ahead of it in SDs. Bold marks the best column and any column within one SD of it, and an asterisk marks a clear winner, ahead of every other column by at least one SD. On seizure rows, <em>window</em> marks a window-level AUROC instead of the event-level score. A dagger marks BCI datasets run from the NeuroAtlas preprocessed release rather than from the raw MOABB download.</p>
 
-  <div class="table-wrap wide" id="tab-all">
+  <div class="table-wrap" id="tab-all">
 <table class="results">
 <caption><b>Table 2.</b> Every dataset–task pair: UBM base against the best other EEG foundation model, time-series foundation model and supervised model, and against its own random-weight copy.</caption>
 <thead><tr><th scope="col">Dataset</th><th scope="col">UBM base<small>(rank)</small></th><th scope="col">Best other<small>EEG FM</small></th><th scope="col">Best<small>time-series FM</small></th><th scope="col">Best<small>supervised</small></th><th scope="col">UBM random<small>weights (gap)</small></th></tr></thead>
@@ -342,9 +344,10 @@
 
   <footer class="post-footer">
     <p>December 2026. <a href="../../index.html">Konstantinos Kontras</a></p>
+    <button type="button" class="theme-switch" aria-pressed="false">Dark page</button>
   </footer>
     </main>
   </div>
-  <script src="../../js/article.js?v=20261218b"></script>
+  <script src="../../js/article.js?v=20261218c"></script>
 </body>
 </html>

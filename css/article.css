@@ -1049,3 +1049,41 @@ figure .plate a { display: block; }
 
 /* the light/dark page switch now sits in the byline */
 .byline .theme-switch { margin-left: auto; }
+
+/* ---------- header: centred title, author and date ---------- */
+.post-header { text-align: center; padding: 4.5rem 0 2.5rem; }
+.post-header h1 { margin: 0 0 1.6rem; }
+.post-header .byline {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.post-header .byline-date {
+  display: block;
+  margin-top: 0.2rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+/* ---------- figures: one width for all, the text column; caption as wide as the figure ---------- */
+figcaption { max-width: none; }
+.table-figure .results-small { min-width: 34rem; }
+
+/* ---------- contents: appendix sections nested ---------- */
+.toc ol ol, .toc-inline ol ol {
+  margin: 0.3rem 0 0;
+  padding-left: 0.9rem;
+  columns: auto;
+  list-style: none;
+}
+.toc ol ol li, .toc-inline ol ol li { padding: 0.12rem 0; }
+.toc ol ol a, .toc-inline ol ol a { font-size: 0.95em; }
+
+/* light/dark page switch, at the end of the post */
+.post-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.post-footer .theme-switch { margin: 0; }
