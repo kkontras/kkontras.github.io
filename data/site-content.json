@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "icon": "far fa-file-alt",
+      "text": "Dec 2026: Accepted at ICLR 2027 for",
+      "link": {
+        "label": "ATEMPO: Amortized Transfer Entropy Model Per-lag Over-Time",
+        "url": "https://mathexlab.github.io/ATEMPO/",
+        "em": true
+      },
+      "suffix": ", led by Emma Andrews."
+    },
+    {
       "icon": "fas fa-microphone",
       "text": "Dec 2026: Panelist on",
       "link": {
@@ -11,14 +21,14 @@
       "suffix": " at the Foundation Models for the Brain and Body workshop, NeurIPS 2026 in Sydney, with Maitreyee Wairagkar and Hubert Banville."
     },
     {
-      "icon": "far fa-file-alt",
-      "text": "Oct 2026: New preprint on transfer entropy estimation:",
+      "icon": "fas fa-trophy",
+      "text": "Dec 2026: Ranked 6th in Track 3 (Sleep Onset) of the",
       "link": {
-        "label": "ATEMPO: Amortized Transfer Entropy Model Per-lag Over-Time",
-        "url": "https://arxiv.org/abs/2610.36536",
+        "label": "EEG/EMG Foundation Challenge 2026",
+        "url": "https://neural-interfaces26.github.io/",
         "em": true
       },
-      "suffix": "."
+      "suffix": " at the Foundation Models for the Brain and Body workshop, NeurIPS 2026."
     },
     {
       "icon": "fab fa-github",
