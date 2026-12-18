@@ -66,4 +66,13 @@
       }
     });
   }
+  // Site menu (phones): open and close the collapsed list.
+  var nav = document.querySelector('.site-nav');
+  var toggle = nav && nav.querySelector('.site-nav__toggle');
+  if (toggle) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
 })();

@@ -14,17 +14,25 @@
   <link rel="icon" type="image/svg+xml" href="../../media/icons/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
-  <link rel="stylesheet" href="../../css/article.css?v=20261218">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lato:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="../../css/article.css?v=20261218b">
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
   <p class="draft-bar"><strong>Draft preview.</strong> Not for publication: comments from co-authors and the UBM team are due on 22 December, and this page is not linked from the site.</p>
-  <nav class="site-bar" aria-label="Site">
-    <a class="home" href="../../index.html">Konstantinos Kontras</a>
-    <a class="optional" href="../../index.html#research">Research</a>
-    <a class="optional" href="https://kkontras.github.io/NeuroAtlas/">NeuroAtlas</a>
-    <button type="button" class="theme-switch" aria-pressed="false">Dark page</button>
+  <nav class="site-nav" aria-label="Site">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="../../index.html">Konstantinos Kontras</a>
+      <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-links" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <ul class="site-nav__links" id="site-nav-links">
+        <li><a href="../../index.html#about">Home</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#blog" aria-current="page">Blog</a></li>
+        <li><a href="../../index.html#philosophy">Philosophy</a></li>
+        <li><a href="../../index.html#world-notes">World Notes</a></li>
+        <li><a href="../../index.html#contact">Contact</a></li>
+      </ul>
+    </div>
   </nav>
   <div class="layout">
     <nav class="toc" aria-label="Contents">
@@ -51,6 +59,7 @@
       <span><strong>Konstantinos Kontras and the NeuroAtlas team</strong></span>
       <span>December 2026</span>
       <span>12 min read</span>
+      <button type="button" class="theme-switch" aria-pressed="false">Dark page</button>
     </div>
   </header>
   <details class="toc-inline">
@@ -336,6 +345,6 @@
   </footer>
     </main>
   </div>
-  <script src="../../js/article.js?v=20261218"></script>
+  <script src="../../js/article.js?v=20261218b"></script>
 </body>
 </html>
