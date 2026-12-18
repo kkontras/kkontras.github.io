@@ -918,3 +918,45 @@ figcaption b {
     display: none !important;
   }
 }
+
+/* ---------- pieces of the LaTeX-sourced post ---------- */
+
+.article ol.findings > li { margin-bottom: 0.7rem; }
+
+.article hr.rule {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 2.5rem 0 2rem;
+}
+
+.cite-ref { text-decoration: none; }
+
+.article ol.refs {
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  padding-left: 1.6rem;
+}
+.article ol.refs li { margin-bottom: 0.6rem; }
+.article ol.refs a { word-break: break-word; }
+
+figure .plate a { display: block; }
+
+/* Table 1: a small table inside a figure, caption below as in the PDF */
+.table-figure .table-wrap { margin: 0; }
+.results-small { min-width: 38rem; }
+.results tr.span th {
+  text-align: center;
+  font-weight: 600;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.3rem;
+}
+.results tr.span th + th { border-left: 1px solid var(--rule); }
+
+/* Phones: figures keep a legible minimum width and scroll sideways
+   (tapping a figure opens it at full size). */
+@media (max-width: 640px) {
+  figure .plate { padding: 0.6rem; overflow-x: auto; }
+  figure .plate img { min-width: 34rem; }
+}
