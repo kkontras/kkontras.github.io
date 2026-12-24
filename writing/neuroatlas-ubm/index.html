@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lato:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
-  <link rel="stylesheet" href="../../css/article.css?v=20261224b">
+  <link rel="stylesheet" href="../../css/article.css?v=20261224c">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="c96fbae3-e161-4b32-97df-5ec2b826ff1a" data-domains="kkontras.github.io"></script>
 </head>
 <body>
@@ -159,6 +159,8 @@
   <p><span class="lead-in">Models and benchmarks have to mature together.</span> In vision and language, benchmarks matured before large-scale pretraining; in EEG the models are arriving first. We would measure progress by three bars, cleared in order: beat the model’s own random-weight copy, beat a simple supervised model on the metric a clinician or BCI user relies on, and keep that lead on new sites, devices and days without new labels. UBM clears the first bar on sleep and the second on seizure detection. No benchmark yet tests the third, and few score models against patient outcomes&nbsp;[<a class="cite-ref" href="#ref-6">6</a>]. Getting there needs one agreed metric per task family, datasets reserved for testing, and a private test set refreshed every year.</p>
 
   <p>UBM is worth building on. Whether it is universal, our benchmarks cannot yet tell.</p>
+
+  <p>NeuroAtlas 0.2.0 now includes UBM, MIND-EEG and other recent models. Anyone can run them on the full benchmark or on their own data with <code>pip install neuroatlas-bench</code> (<a href="https://github.com/kkontras/NeuroAtlas">github.com/kkontras/NeuroAtlas</a>).</p>
 
   <hr class="rule">
 

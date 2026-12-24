@@ -1090,3 +1090,11 @@ figcaption { max-width: none; }
 /* light/dark page switch, at the end of the post */
 .post-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .post-footer .theme-switch { margin: 0; }
+
+/* ---------- inline code ---------- */
+
+.article code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.875em;
+  white-space: nowrap;
+}
