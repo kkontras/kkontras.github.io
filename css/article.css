@@ -558,24 +558,30 @@ figure {
   margin: 2.25rem 0 2.5rem;
 }
 
+/* No frame around a figure. On the dark page the figures keep a white ground, since their text is dark. */
 figure .plate {
+  background: none;
+  padding: 0;
+}
+
+[data-theme="dark"] figure .plate {
   background: var(--figure-bg);
-  border-radius: 6px;
-  padding: 1.25rem;
-  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 0.75rem;
 }
 
-[data-theme="light"] figure .plate,
-:root:not([data-theme]) figure .plate {
-  border-color: transparent;
-  box-shadow: 0 0 0 1px var(--rule);
-}
-
+/* --w: the figure's share of the text column, set per image by the converter (1 when absent). */
 figure img {
   display: block;
-  width: 100%;
+  width: calc(100% * var(--w, 1));
   height: auto;
   margin: 0 auto;
+}
+
+/* The figures are drawn on white: on the light page, let the page colour show through instead. */
+[data-theme="light"] figure img,
+:root:not([data-theme]) figure img {
+  mix-blend-mode: multiply;
 }
 
 figure.narrow img {
@@ -660,9 +666,9 @@ figcaption b {
 .copy-bib {
   font-family: var(--sans);
   font-size: 0.8125rem;
-  color: var(--ahead-ink);
+  color: var(--ink-soft);
   background: none;
-  border: 1px solid currentColor;
+  border: 1px solid var(--rule);
   border-radius: 999px;
   padding: 0.25rem 0.8rem;
   cursor: pointer;
@@ -893,9 +899,6 @@ figcaption b {
     padding-right: 1.1rem;
   }
 
-  figure .plate {
-    padding: 0.6rem;
-  }
 
   .site-bar a.optional {
     display: none;
@@ -957,8 +960,8 @@ figure .plate a { display: block; }
 /* Phones: figures keep a legible minimum width and scroll sideways
    (tapping a figure opens it at full size). */
 @media (max-width: 640px) {
-  figure .plate { padding: 0.6rem; overflow-x: auto; }
-  figure .plate img { min-width: 34rem; }
+  figure .plate { overflow-x: auto; }
+  figure .plate img { min-width: calc(34rem * var(--w, 1)); }
 }
 
 /* ---------- site menu bar: the same bar as on the rest of kkontras.github.io ---------- */
@@ -1070,7 +1073,7 @@ figure .plate a { display: block; }
   color: var(--ink-soft);
 }
 
-/* ---------- figures: one width for all, the text column; caption as wide as the figure ---------- */
+/* ---------- figures: at most the text column; a figure drawn smaller is shown smaller (width set per image) ---------- */
 figcaption { max-width: none; }
 .table-figure .results-small { min-width: 34rem; }
 
