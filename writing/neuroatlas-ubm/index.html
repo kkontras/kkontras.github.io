@@ -39,8 +39,8 @@
       <ol>
         <li><a href="#how-we-tested-ubm">How we tested UBM</a></li>
         <li><a href="#section-1">1. UBM is among the best EEG foundation models we have tested</a></li>
-        <li><a href="#section-2">2. Against supervised models, the type of probe decides</a></li>
-        <li><a href="#section-3">3. More parameters help on most tasks</a></li>
+        <li><a href="#section-2">2. UBM’s performance relative to supervised models depends on the probe</a></li>
+        <li><a href="#section-3">3. Performance improves with model size</a></li>
         <li><a href="#where-this-leaves-the-field">Where this leaves the field</a></li>
         <li><a href="#references">References</a></li>
         <li><a href="#appendix">Appendix</a>
@@ -64,8 +64,8 @@
     <ol>
       <li><a href="#how-we-tested-ubm">How we tested UBM</a></li>
       <li><a href="#section-1">1. UBM is among the best EEG foundation models we have tested</a></li>
-      <li><a href="#section-2">2. Against supervised models, the type of probe decides</a></li>
-      <li><a href="#section-3">3. More parameters help on most tasks</a></li>
+      <li><a href="#section-2">2. UBM’s performance relative to supervised models depends on the probe</a></li>
+      <li><a href="#section-3">3. Performance improves with model size</a></li>
       <li><a href="#where-this-leaves-the-field">Where this leaves the field</a></li>
       <li><a href="#references">References</a></li>
       <li><a href="#appendix">Appendix</a>
@@ -90,8 +90,8 @@
 
   <ol class="findings">
     <li><b>UBM is among the best EEG foundation models we have tested.</b> It leads the other foundation models on sleep staging and ranks first of 24 models on seizure detection in four long clinical datasets.</li>
-    <li><b>Against supervised models, the type of probe decides.</b> With a linear probe, which sees one 30-second epoch at a time, UBM trails the supervised sleep stagers on most cohorts; those look at several minutes of recording around each epoch. Give every model the same small sequence model over neighbouring epochs, and the gap narrows, leaving UBM ahead on 2 of 12 cohorts and behind on 4. Its frozen features already beat supervised seizure detectors, while supervised models still win on brain age.</li>
-    <li><b>More parameters help on most tasks.</b> Larger checkpoints rank higher on sleep staging, brain age and seizure detection, while the second largest matches or passes the largest on sleep events and BCI. Pretrained UBM base is ahead of the same network with random weights on most tasks, by a margin that varies widely.</li>
+    <li><b>UBM’s performance relative to supervised models depends on the probe.</b> With a linear probe applied to individual 30-second epochs, UBM underperforms the supervised sleep stagers on most cohorts; these models use several minutes of context around each epoch. Applying the same small sequence model on top of every model narrows the gap, with UBM ahead on 2 of 12 cohorts and behind on 4. On seizure detection, frozen UBM features are clearly ahead of the supervised detectors on 3 of 5 datasets, whereas supervised models retain an advantage in brain-age prediction.</li>
+    <li><b>Performance improves with model size.</b> Larger checkpoints rank higher on sleep staging, brain age and seizure detection, while the second largest matches or passes the largest on sleep events and BCI. Pretrained UBM base is ahead of the same network with random weights on most tasks, by a margin that varies widely.</li>
   </ol>
 
   <h2 id="how-we-tested-ubm">How we tested UBM</h2>
@@ -117,11 +117,11 @@
 
   <p>MIND-EEG base, scored on the dataset–task pairs outside both models’ pretraining corpora, is on par with UBM base on about half of them and clearly behind on the rest (last column of <a href="#tab-all">Table&nbsp;2</a>). Against the other EEG foundation models, it is on par with the best one.</p>
 
-  <h2 id="section-2">2. Against supervised models, the type of probe decides</h2>
+  <h2 id="section-2">2. UBM’s performance relative to supervised models depends on the probe</h2>
 
   <p>Task-specific supervised models, trained with labels for one task, are the strongest reference a foundation model can be compared with. The sleep stagers and seizure detectors were trained on datasets other than the ones tested here, and the brain-age model on each cohort’s training folds.</p>
 
-  <p>To score a 30-second epoch, sleep experts look at the minutes around it, and so do the supervised sleep stagers. A linear probe sees only the epoch itself, and with it the supervised models lead on most cohorts. With a small sequence model over the surrounding ten minutes on top of every frozen model, UBM is ahead of the best supervised model on 2 of the 12 cohorts for which we have sequence-model results for every model (UCDDB and MESA), within noise on 6 and behind on 4 (<a href="#fig-lstm">Figure&nbsp;2</a>). For a fair benchmark, each task family therefore needs an agreed probe.</p>
+  <p>To score a 30-second epoch, sleep experts look at the minutes around it, and so do the supervised sleep stagers. A linear probe is applied to each epoch on its own, and with it the supervised models lead on most cohorts. With a small sequence model over the surrounding ten minutes on top of every frozen model, UBM is ahead of the best supervised model on 2 of the 12 cohorts for which we have sequence-model results for every model (UCDDB and MESA), within noise on 6 and behind on 4 (<a href="#fig-lstm">Figure&nbsp;2</a>). For a fair benchmark, each task family therefore needs an agreed probe.</p>
 
   <figure id="fig-lstm">
     <div class="plate"><a href="fig_lstm_v2_clip.svg" title="Open the figure at full size"><img src="fig_lstm_v2_clip.svg" width="642" height="491" style="--w:0.64" loading="lazy" alt="Figure 2: A sequence model narrows the sleep-staging gap to supervised models."></a></div>
@@ -137,7 +137,7 @@
     <figcaption><b>Figure 3. Clinical sleep metrics do not always follow <i>κ</i>.</b> Error per night between the value computed from a model’s predicted hypnogram and from the scorer’s hypnogram on the MESA nights scored by every model; lower is better. Dot: median, bar: interquartile range, bold: lowest median (within 5%). STAGES is in <a href="#fig-hypfull">Figure&nbsp;6</a> in the appendix.</figcaption>
   </figure>
 
-  <h2 id="section-3">3. More parameters help on most tasks</h2>
+  <h2 id="section-3">3. Performance improves with model size</h2>
 
   <p>The four released checkpoints range from 1.6 to 85 million parameters (<a href="#fig-scale">Figure&nbsp;4</a>). On sleep staging, brain age and seizure detection, each one ranks higher than the one below. On sleep events the two largest tie, and on BCI the second largest ranks slightly above base. On brain age, the two smallest rank about level with UBM base with random weights, while pretrained base reaches a mean percentile rank of 87%. This matters for wearables and other edge devices, which cannot run an 85-million-parameter encoder. As David J. Heeger (NYU) pointed out to us, benchmarks rarely ask how much of a foundation model’s benefit survives at the sizes these devices allow.</p>
 
